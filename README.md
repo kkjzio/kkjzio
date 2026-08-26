@@ -25,4 +25,4 @@ Everything I build is fueled by a love for technology. If you are interested in 
 *Feel free to explore my repositories, and let's build something awesome together!*
 
 
-[![Top Langs](https://github-readme-stats-git-master-kkjzios-projects.vercel.app/api/top-langs/?username=anuraghazra&layout=donut)](https://github.com/kkjzio)
+[![Top Langs](https://github-readme-stats-git-master-kkjzios-projects.vercel.app/api/?username=kkjzio&show_icons=true&theme=radical)](https://github.com/kkjzio)
